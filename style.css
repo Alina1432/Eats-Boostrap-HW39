@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.header-link{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    color: #252B42;
+    text-decoration: none;
+}
+
+.header-link:hover{
+    color: #FA4A0C;
+    transition: 250ms;
+}
+
+.app {
+    background-image: url(./imgs/bcr\ Eats.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-bottom: 130px;
+}
+
+.app-subtitle {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0.1px;
+    color: #F6F6F6;
+}
+
+.app-title {
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 58px;
+    line-height: 80px;
+    letter-spacing: 0.2px;
+    color: #FFFFFF;
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.app-text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 38px;
+    letter-spacing: 0.2px;
+    color: #F6F6F6;
+}
+
+.app-delivery {
+    background-color: #FA4A0C;
+    box-shadow: 0px 10px 30px 0px #B7322733;
+    color: #FFFFFF;
+    width: 236px;
+    height: 68px;
+    border-radius: 30px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0.1px;
+}
+
+.app-menu {
+    border: 1px solid #FFFFFF;
+    width: 236px;
+    height: 68px;
+    border-radius: 30px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0.1px;
+    color: #FFFFFF;
+}
+
+.phone-title{
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 36px;
+    letter-spacing: 0.1px;
+    color: #000000;
+    width: 100%;
+}
+
+.phone-first-subtitle{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0.1px;
+    color: #FA4A0C;
+}
+
+.phone-first--title{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 57px;
+    letter-spacing: 0.2px;
+    color: #252B42;
+}
+
+.phone-first--text{
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 38px;
+    letter-spacing: 0.2px;
+    color: #737373;
+    width: 480px;
+}
+
+.order{
+    background-image: url(./imgs/bcr-order\ Eats.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-bottom: 130px;
+}
+
+.order-title{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 57px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.order-text{
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 38px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.order-play{
+    background-color: #FA4A0C;
+    box-shadow: 0px 10px 30px 0px #B7322733;
+    color: #FFFFFF;
+    width: 142px;
+    height: 64px;
+    border-radius: 10px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0.2px;
+}
+
+.order-app{
+    border: 1px solid #FFFFFF;
+    width: 173px;
+    height: 60px;
+    border-radius: 10px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0.2px;
+    color: #FFFFFF;
+}
+
+.footer-text{
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.1px;
+    text-align: right;
+    color: #5C5C5C;
+}
